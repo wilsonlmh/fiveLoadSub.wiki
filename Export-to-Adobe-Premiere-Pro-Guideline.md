@@ -27,6 +27,6 @@ fiveLoadSub use Final Cut Pro XML as a interchange format to import to Premiere.
 
 
 ## Notice:
-* Do use anamorphic. If your video/sequence is anamorphic, create title template without anamorphic first(e.g. create 1920x1080 title for 1440x1080 anamorphic). You will be able to copy/interchange anything without problem between anamorphic and non-anamorphic sequence in Premiere.
+* Do use anamorphic. If your video/sequence is anamorphic, create title template without anamorphic first(e.g. create 1920x1080 title for 1440x1080 anamorphic). You will be able to copy/interchange anything without problem between anamorphic and non-anamorphic sequences in Premiere.
 * For center/right aligned text box, you may let the box fill the whole frame and put it at the center. For example, 1280x720 text box with `left`:640, `top`:360. You can also use the `Horizontal Center` button in title designer. For you information, Premiere don't have a anchor point attribute in title designer.
-* 
+* 24/25/30/50/60 fps is supported. 59.94 or 29.97 equal to 60 and 30. It's not quite import because you will be able to copy/interchange anything without problem between different frame rate sequences in Premiere.
