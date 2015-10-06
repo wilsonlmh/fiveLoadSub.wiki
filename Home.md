@@ -5,9 +5,9 @@ fiveLoadSub 是一個以純HTML+Javascript編寫的字幕軟件。fiveLoadSub主
 
 
 ## Browse guide / 瀏覽這個wiki
-Please refer to the index on right hand side.
+Please refer to the `Page` lists on right hand side.
 
-請看右手邊的列表。
+請看右手邊`Pages`的列表。
 
 
 ## Why call it "fiveLoadSub"? / 為何叫做"fiveLoadSub"?
