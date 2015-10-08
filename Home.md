@@ -10,6 +10,7 @@ Please refer to the `Page` lists on right hand side.
 
 請看右手邊`Pages`的列表。
 
+请看右手边`Pages`的列表。
 
 ## Why call it "fiveLoadSub"? / 為何叫做"fiveLoadSub"?
 "five" represent HTML 5. And you may thought it pronounce similar to another similar software without price tag :P The first letter may always be lower case because it's a naming rule(or naming style) for NextStep or ObjC.
