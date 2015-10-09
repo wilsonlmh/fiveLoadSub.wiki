@@ -5,7 +5,7 @@ Only one sentence: Download all files(maybe in zip, so unzip) and run index.html
 
 只有一句话: 下载所有档案(大概会是zip格式, 那就解压) 并打开index.html
 
-Download Link/下載連結/下载连結: http://wilsonlmh.github.io/fiveLoadSub/
+Download Link/下載連結/下载连結: https://github.com/wilsonlmh/fiveLoadSub/archive/master.zip
 
 ## Begin to use / 開始使用
 
