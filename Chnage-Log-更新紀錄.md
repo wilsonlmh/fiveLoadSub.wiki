@@ -1,22 +1,26 @@
 #Chnage Log 更新紀錄
 
-##0.x
+##v0.x
+###v0.6.1(2015-10-11)
+* Bug fix: UUID issue, now works fine in both FCPX 10.1.x and 10.2.x
+* 修恢: UUID碰撞問題, 現在無論FCPX 10.1.x還是10.2.x都能使用了
 
 ###v0.6(2015-10-10)
+* Added: Export to Final Cut Pro X capability. Similar to Premiere export. Able to custom title template
 * 加入Final Cut Pro X匯出功能, 和Premiere一樣, 可自定樣式。
-* Added: Export to Final Cut Pro X 
 
 ###v0.5.2(2015-10-10)
-* 修恢: srt 補零位問題
 * Bug fix: srt zero padding issue
+* 修恢: srt 補零位問題
 
 ###v0.5.1(2015-10-10)
-* 修恢: srt 編號不正確問題
 * Bug fix: srt sequence number incorrect
+* 修恢: srt 編號不正確問題
 
 ###v0.5
-*
+* Add: Export to Premiere capability. Able to custom title template for transition or motion.
 * 加入Premiere匯出功能, 可把做好字幕放入Premiere的序列, 並且能自定樣式。方便做轉場效果, 動畫等。
 
 ###v0.4
+* Add real-time subtitle overlay display on video player
 * 加入播放器字幕即時預覧功能
