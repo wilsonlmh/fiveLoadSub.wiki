@@ -3,7 +3,7 @@
 ##v0.x
 ###v0.6.1(2015-10-11)
 * Bug fix: UUID issue, now works fine in both FCPX 10.1.x and 10.2.x
-* 修恢: UUID碰撞問題, 現在無論FCPX 10.1.x還是10.2.x都能使用了
+* 修復: UUID碰撞問題, 現在無論FCPX 10.1.x還是10.2.x都能使用了
 
 ###v0.6(2015-10-10)
 * Added: Export to Final Cut Pro X capability. Similar to Premiere export. Able to custom title template
