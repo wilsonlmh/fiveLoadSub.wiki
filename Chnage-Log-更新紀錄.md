@@ -1,6 +1,12 @@
 #Chnage Log 更新紀錄
 
 ##v0.x
+###v0.6.2(2015-10-11)
+* Bug fix: FCPX missing gap in the very begining
+* Add: Able to export without video, meanwhile it can act as converter
+* 修復: FCPX匯出開頭位置不對的問題
+* 加入: 可不需要匯入影片都可以匯出字幕, 換句話可當作是格式轉換器
+
 ###v0.6.1(2015-10-11)
 * Bug fix: UUID issue, now works fine in both FCPX 10.1.x and 10.2.x
 * 修復: UUID碰撞問題, 現在無論FCPX 10.1.x還是10.2.x都能使用了
