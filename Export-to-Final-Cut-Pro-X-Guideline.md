@@ -20,8 +20,9 @@ Final Cut Pro X provide easy, lightweight XML interchange format(*.fcpxml, v1.5)
 
 ## Step 3: Import back to Final Cut Pro X
 1. Double click the output file or use `File`->`Import`->`XML` to locate you subtitle `.fcpxml` file.
-2. Choose the first project(It may contain only one). and `OK`. And you will got the timeline and subtitles!
-3. You **SHOULD NOT** edit this sequence/timeline directly. Instead, copy the titles out from timeline and paste to other sequence.
+2. Choose the library you want to be imported. 
+3. And you will got the timeline and subtitles!
+4. You **SHOULD NOT** edit this sequence/timeline directly. Instead, copy the titles out from timeline and paste to other sequence.
 
 
 ## Notice:
