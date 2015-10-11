@@ -14,7 +14,7 @@ Final Cut Pro X 提供簡易快速的XML交換格式(*.fcpxml, v1.5), HTML+JS處
      ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0001.png)
      ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0002.png)
 
-4. 現在你的模版已經做好了, 到 `檔案`->`輸出XML` 把時間軸輸出成一個`.fcpxml`檔案.
+4. 現在你的模版已經做好了, 到 `檔案`->`輸出XML` 把時間軸輸出成一個`.fcpxml`檔案。**在Final Cut Pro X 10.2或以後版本, 必需選1.4版本的XML**
 
      ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0003.png)
      ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0008.png)
