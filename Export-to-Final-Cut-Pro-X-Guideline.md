@@ -14,7 +14,7 @@ Final Cut Pro X provide easy, lightweight XML interchange format(*.fcpxml, v1.5)
      ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0001.png)
      ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0002.png)
 
-4. Now your template is ready! Go `File`->`Export XML` to export a `.fcpxml` file.
+4. Now your template is ready! Go `File`->`Export XML` to export a `.fcpxml` file. **For Final Cut Pro X 10.2.x, you may choose 1.4 version of XML.**
 
      ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0003.png)
 
