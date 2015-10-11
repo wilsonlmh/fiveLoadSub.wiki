@@ -1,9 +1,12 @@
 ## Concept
 Final Cut Pro X provide easy, lightweight XML interchange format(*.fcpxml, v1.5). HTML+JS is easy to process with XML. You can also make custom template to all your title/subtitles!
 
+
 ## Step 1: Prepare .fcpxml as template
 
 1. In Final Cut Pro X, create a project. 
+
+![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0000.png)
 2. Add/drag a title in the timeline. Edit what every style you want. You may able to use motion or any animation since motion templates are store outside of FCPX. You just do need to worry about that.
 3. Put `{fiveLoadSub.replacement[n]}` on the text box you want to be replaced(as subtitle text). The `n` is a incremental number start from **ONE**. You can add more then one text box to archive multi-language subtitle. Just put more `{fiveLoadSub.replacement[n]}`. In most case, you only need one subtitle channel. So you should type `{fiveLoadSub.replacement[1]}` in the text box.
 4. Now your template is ready! Go `File`->`Export XML` to export a `.fcpxml` file.
