@@ -54,7 +54,7 @@ Final Cut Pro X provide easy, lightweight XML interchange format(*.fcpxml, v1.5)
 
 3. And you will got the timeline and subtitles!
 
-     ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0011.png)
+     ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0012.png)
 
 4. You **SHOULD NOT** edit this sequence/timeline directly. Instead, copy the titles out from timeline and paste to other sequence.
 
