@@ -34,7 +34,7 @@ Final Cut Pro X 提供簡易快速的XML交換格式(*.fcpxml, v1.5), HTML+JS處
      ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0006.png)
      ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0008.png)
 
-5. 然後你長、寬、幀速率等資訊應該自動會讀取到。我們不建議你更改這些資料, 但你如果明白原理的可以嘗試:
+5. 然後長、寬、幀速率等資訊應該自動會讀取到。我們不建議你更改這些資料, 但你如果明白原理的可以嘗試:
 
      ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0007.png)
 
