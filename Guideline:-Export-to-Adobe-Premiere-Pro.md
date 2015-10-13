@@ -4,16 +4,34 @@ fiveLoadSub use Final Cut Pro XML as a interchange format to import to Premiere.
 ## Step 1: Prepare .prtl
 
 1. In Adobe Premiere, create a title and do any styling you want. 
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0013.png)
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0014.png)
+
 2. For center/right align text box, you **MUST** adjust the width to fill whole frame. Or you will result align issue. 
 
       a) To do this, draw a text box without typing anything.
 
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0015.png)
+
+
       b) Define the width of the box equal to your video. e.g. 1920 pixels
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0016.png)
+
 
       c) Put it the the center of the frame by using `Horizontal Center` button.
 
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0017.png)
+
 3. Fill in `{fiveLoadSub.replacement[n]}` in the text box. `n` refer to the sequence number of text box and start from 1. If a subtitle overlap on previous one, fiveLoadSub will put it to high number of text box. For most case you maybe only need one, so fill the box with `{fiveLoadSub.replacement[1]}` .
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0018.png)
+
 4. Export the title by clicking `Files`->`Export`->`Title` after selected the title in project view.
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0019.png)
 
 ## Step 2: Import .prtl into fiveLoadSub
 1. Assume you've finished subtitling.
