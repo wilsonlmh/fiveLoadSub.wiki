@@ -59,15 +59,38 @@ fiveLoadSub use Final Cut Pro XML as a interchange format to import to Premiere.
 7. Click `OK` and fiveLoadSub will generate the file for you.
 8. Now you can click `Save as...` to download the zip. It contain a XML file and serveal .prtl files.
 
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0025.png)
+
+
 ## Step 3: Import back to Adobe Premiere Pro
 1. Drag the xml or use `File`->`Import` to import the XML.
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0027.png)
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0026.png)
+
 2. You may need to relocate the .prtl files. They are in the `sub` folder near the XML.
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0028.png)
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0029.png)
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0030.png)
+
 3. After located one of them, other will be automatically found.
 4. Now open the imported folder in project view and you got it!
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0031.png)
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0032.png)
+
 5. You **SHOULD NOT** edit this sequence/timeline directly. Instead, copy the titles out from timeline and paste to other sequence.
 
 
 ## Notice:
 * Do use anamorphic. If your video/sequence is anamorphic, create title template without anamorphic first(e.g. create 1920x1080 title for 1440x1080 anamorphic). You will be able to copy/interchange anything without problem between anamorphic and non-anamorphic sequences in Premiere.
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0033.png)
+
 * For center/right aligned text box, you may let the box fill the whole frame and put it at the center. For example, 1280x720 text box with `left`:640, `top`:360. You can also use the `Horizontal Center` button in title designer. For you information, Premiere don't have a anchor point attribute in title designer.
 * 24/25/30/50/60 fps is supported. 59.94 or 29.97 equal to 60 and 30. It's not quite import because you will be able to copy/interchange anything without problem between different frame rate sequences in Premiere.
