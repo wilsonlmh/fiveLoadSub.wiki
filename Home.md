@@ -1,9 +1,9 @@
 ## Introduce to fiveLoadSub / fiveLoadSub 簡介
 fiveLoadSub is a pure HTML+Javascript subtitling software. fiveLoadSub focus on TV/MV/News subtitling production and objective to save your time. With ultra user-friendly interface, fiveLoadSub is extreme easy to use. fiveLoadSub run right on your web browser so it's cross-platform natively!
 
-fiveLoadSub 是一個以純HTML+Javascript編寫的字幕軟件。fiveLoadSub主要面向 新聞/電視/MV 制作上的字幕應用, 為了節省時間而存在, 有著極度簡潔的介面並非常容易使用。fiveLoadSub可直接在你的瀏覽器上執行, 因此原生就是多平台!
+fiveLoadSub 是一個以純HTML+Javascript編寫的字幕軟件。fiveLoadSub主要面向 新聞/紀錄片/MV 制作上的字幕應用, 為了節省時間而存在, 有著極度簡潔的介面並非常容易使用。fiveLoadSub可直接在你的瀏覽器上執行, 因此原生就是多平台!
 
-fiveLoadSub是一个以纯HTML+的Javascript编写的字幕软件.fiveLoadSub主要面向新闻/电视/ MV制作上的字幕应用，为了节省时间而存在，有着极度简洁的介面并非常容易使用.fiveLoadSub可直接在你的浏览器上执行，因此原生就是多平台！
+fiveLoadSub是一个以纯HTML+的Javascript编写的字幕软件.fiveLoadSub主要面向新闻/紀錄片/MV制作上的字幕应用，为了节省时间而存在，有着极度简洁的介面并非常容易使用.fiveLoadSub可直接在你的浏览器上执行，因此原生就是多平台！
 
 ## Browse guide / 瀏覽這個wiki
 Please refer to the `Page` lists on right hand side.
