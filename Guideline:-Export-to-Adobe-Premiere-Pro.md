@@ -33,13 +33,29 @@ fiveLoadSub use Final Cut Pro XML as a interchange format to import to Premiere.
 
     ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0019.png)
 
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0020.png)
+
 ## Step 2: Import .prtl into fiveLoadSub
 1. Assume you've finished subtitling.
 2. Click `Save Subtitle` on the top ribbon.
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0004.png)
+
 3. Click the Premiere XML icon.
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0021.png)
+
 4. Choose the .prtl file from the file input
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0022.png)
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0023.png)
+
 5. You may get width and height automatically if things all right. We don't recommend you to change the value. But you can if you really want to.
 6. Fill in frame rate also.
+
+    ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0024.png)
+
 7. Click `OK` and fiveLoadSub will generate the file for you.
 8. Now you can click `Save as...` to download the zip. It contain a XML file and serveal .prtl files.
 
