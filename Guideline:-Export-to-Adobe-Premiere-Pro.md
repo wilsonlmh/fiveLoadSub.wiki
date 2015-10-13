@@ -41,7 +41,7 @@ fiveLoadSub use Final Cut Pro XML as a interchange format to import to Premiere.
 
     ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0004.png)
 
-3. Click the Premiere XML icon.
+3. Click the `XML for Adobe Premiere` icon.
 
     ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0021.png)
 
@@ -92,5 +92,4 @@ fiveLoadSub use Final Cut Pro XML as a interchange format to import to Premiere.
 
     ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0033.png)
 
-* For center/right aligned text box, you may let the box fill the whole frame and put it at the center. For example, 1280x720 text box with `left`:640, `top`:360. You can also use the `Horizontal Center` button in title designer. For you information, Premiere don't have a anchor point attribute in title designer.
 * 24/25/30/50/60 fps is supported. 59.94 or 29.97 equal to 60 and 30. It's not quite import because you will be able to copy/interchange anything without problem between different frame rate sequences in Premiere.
