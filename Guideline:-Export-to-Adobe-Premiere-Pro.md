@@ -4,7 +4,14 @@ fiveLoadSub use Final Cut Pro XML as a interchange format to import to Premiere.
 ## Step 1: Prepare .prtl
 
 1. In Adobe Premiere, create a title and do any styling you want. 
-2. For center/right align text box, you **MUST** adjust the width to fill whole frame. Or you will result align issue.
+2. For center/right align text box, you **MUST** adjust the width to fill whole frame. Or you will result align issue. 
+
+      a) To do this, draw a text box without typing anything.
+
+      b) Define the width of the box equal to your video. e.g. 1920 pixels
+
+      c) Put it the the center of the frame by using `Horizontal Center` button.
+
 3. Fill in `{fiveLoadSub.replacement[n]}` in the text box. `n` refer to the sequence number of text box and start from 1. If a subtitle overlap on previous one, fiveLoadSub will put it to high number of text box. For most case you maybe only need one, so fill the box with `{fiveLoadSub.replacement[1]}` .
 4. Export the title by clicking `Files`->`Export`->`Title` after selected the title in project view.
 
