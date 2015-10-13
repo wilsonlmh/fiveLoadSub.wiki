@@ -11,7 +11,7 @@ fiveLoadSub利用Final Cut Pro XML作為交換格式匯入到Premiere。XML內�
 
 2. 如果你需要把文字 **置中** 或 **置右**, 你**必須**把文字框的寬度填滿整個畫面, 否則你很可能遇到對齊不準的問題。
 
-      a) 做法如下: 畫一個文字框但**不要**輸入任何東西
+      a) 做法如下: 畫一個文字框但**不要**輸入任何東西 <<<< **再看清楚, 先畫文字框但不要輸入任何東西**
 
     ![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0015.png)
 
