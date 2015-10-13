@@ -1,6 +1,10 @@
 #Chnage Log 更新紀錄
 
 ##v0.x
+###v0.7(2015-10-14)
+* Added: Export to Final Cut Pro 7 capability. Similar to FCPX/Premiere export. Able to custom title template
+* 加入Final Cut Pro 7匯出功能, 和FCPX/Premiere一樣, 可自定樣式。
+
 ###v0.6.2(2015-10-11)
 * Bug fix: FCPX missing gap in the very begining
 * Add: Able to export without video, meanwhile it can act as converter
