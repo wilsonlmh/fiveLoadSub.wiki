@@ -1,8 +1,15 @@
 #Chnage Log 更新紀錄
 
 ##v0.x
+
+###v0.7.2(2015-10-14)
+* Bug fix: FCP7 import result one-frame-length subtitles issue
+* Improvement: use blob instead data-url, 10x performance boost!
+* 修復: FCP7匯入十個字幕以上全變一格問題
+* 改進: 用blob代替data-url, 效能加快十倍!!
+
 ###v0.7.1(2015-10-14)
-* improvement: big improvement in performance. for output to premiere, only 45seconds needed for 1600 subtitles(a 2-hours-long-film)
+* Improvement: big improvement in performance. for output to premiere, only 45seconds needed for 1600 subtitles(a 2-hours-long-film)
 * 改進: 大量字幕效能改進,實測在Premiere輸出1600個字幕(2小時電影)僅需45秒,比原來快三倍
 
 ###v0.7(2015-10-14)
