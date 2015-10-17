@@ -1,6 +1,11 @@
 ## 概念
 fiveLoadSub利用Final Cut Pro XML作為交換格式匯入到Premiere。XML內包含指內Premiere標題樣式檔案(.prtl)的路徑, 每一個字幕就指向一個.prtl檔案。因此你可以自訂字幕的樣式!
 
+###概要:
+![](https://github.com/wilsonlmh/fiveLoadSub/blob/gh-pages/img/forWiki/0035.png)
+
+
+##詳細步驟
 ## 步驟1: 準備.prtl
 
 1. 在Adobe Premiere內, 建立一個標題, 然後做任何你想要的樣式設計: 
