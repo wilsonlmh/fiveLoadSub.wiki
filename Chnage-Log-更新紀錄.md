@@ -2,6 +2,18 @@
 
 ##v0.x
 
+###v0.8(2015-10-17)
+* Change: Theme change
+* Improvement: Support multi-language and include English, Traditional Chinese and Simplified Chinese now!
+* Add: Added standalone version. All-in-one HTML file for portable distribution.
+  
+  Download address: https://github.com/wilsonlmh/fiveLoadSub/archive/dist.zip
+* 更改: 更變外觀主題
+* 改進: 原生支援多國語言, 現已支援中文(繁體及簡體)及英文。
+* 新增: 特別制作單檔案版本, 所有資源均封裝到一個HTML檔案, 方便攜帶使用或散佈。
+
+  下載: https://github.com/wilsonlmh/fiveLoadSub/archive/dist.zip
+
 ###v0.7.2(2015-10-14)
 * Bug fix: FCP7 import result one-frame-length subtitles issue
 * Improvement: use blob instead data-url, 10x performance boost!
@@ -14,7 +26,7 @@
 
 ###v0.7(2015-10-14)
 * Added: Export to Final Cut Pro 7 capability. Similar to FCPX/Premiere export. Able to custom title template
-* 加入Final Cut Pro 7匯出功能, 和FCPX/Premiere一樣, 可自定樣式。
+* 新增: 加入Final Cut Pro 7匯出功能, 和FCPX/Premiere一樣, 可自定樣式。
 
 ###v0.6.2(2015-10-11)
 * Bug fix: FCPX missing gap in the very begining
