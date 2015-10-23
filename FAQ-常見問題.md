@@ -4,7 +4,7 @@
 
 #### What kind of video/audio file does fiveLoadSub support?  fiveLoadSub支援甚麼格式的影片/音樂檔案格式?
 
-  Ans: Depends on your browser. Most browser support modern web standard and MPEG standard codecs/formats. Including H.264, H.263 and MPEG-2 codec contained in mp4, m4v, mpg. And AAC(LC/HEv1), MP3, PCM contained in m4a, mp3 and wav. Information above is research from internet. Support for any formats in browsers will change over time. However, the information above was tested to be supported by fiveLoadSub.
+  Ans: Depends on your browser. Most browsers support modern web standard and MPEG standard codecs/formats. Including H.264, H.263 and MPEG-2 codec contained in mp4, m4v, mpg. And AAC(LC/HEv1), MP3, PCM contained in m4a, mp3 and wav. Information above is research from internet. Support for any formats in browsers will change over time. However, the information above was tested to be supported by fiveLoadSub.
 
   答: 要視乎你的瀏覽器。大部份瀏覽器都支援常用的已納入Web及MPEG標準下之編碼及格式。包括H.264, H.263, MPEG-2編碼並包藏於mp4, m4v, mpg中。另外還有AAC(LC/HEv1), MP3, 及PCM包藏於m4a, mp3及wav中檔案中。然而瀏覽器所支援的格式及編碼會隨時間推移而改變, 以上資訊只能代表已測試能用於fiveLoadSub。
 
@@ -13,6 +13,12 @@
   Ans: AVI and MOV is only a container. They can contain **anything** inside even a still image. Supporting depends on what kind of video/audio codec contained inside them. As the answer of last question, modern web standard and MPEG standard codec will probably supported. However, MOV maybe only supported by Safari because they both made by Apple. Also, AVI is a legacy format and doesn't really good enough for nowday usage. Maybe only MS Internet Explorer will support AVI but you may know fiveLoadSub doesn't support IE.
 
   答: AVI和MOV僅是一個容器, 裏面可以裝入任何東西包括與影片無關的東西(如相片), 因此支援與否視乎這個容器內所包藏之編碼。如上題所述, 已納入Web及MPEG標準下之編碼有可能會被支援。然而也許只有同是蘋果設計的Safari才支援MOV。另外AVI是一種非常過時的格式, 並不適合現在使用。可能僅有微軟的Internet Explorer才能支援, 但你必需知道fiveLoadSub並不真正支援IE。
+
+#### Why won't support RMVB/FLV/VOB/M2T/MTS etc.? 為甚麼不支援RMVB/FLV/VOB/M2T/MTS等格式?
+
+  Ans: fiveLoadSub is not design for subtitling a long movie / TV program. Instead, it face to producer/director/editor working in short movie, news, MV, documentary. For those users, they're hosting the project in NLE and they can export a low resolution proxy file for subtitling. And so they can choose any output format. For VOB, it's just part of DVD video. A typical DVD contain more than one part. You need to use some rip-software to export the stream. For M2T/MTS, subtitling a source file without any editing is meaningless. You may be wonderful result after edit. I also suggest you don't use those formats even you found your browser support. This is because no one can guarantee the time code will be correct. You may be in vain after hours.
+
+  答: fiveLoadSub並不是設計用於為長篇電影/電視劇集等上字幕, 反而是面向微電影、新聞、MV、紀錄片之制作人/導演/後期人員。他們手握的是剪接中的專案, 隨時可以輸出一個低解析度的代理檔案用作上字幕, 因此你會想到格式可以自由選擇。對於VOB, 它是DVD的一個片段, 一段DVD都包含多個片段, 因此你需用要其他軟件把影片抽取出來。對於M2T/MTS, 我認為你在未剪接的源檔案上制作字幕並無意義, 試試作少許剪接, 也許你會馬上愛上。我亦建議即使你突然發現你的瀏覽器支援這幾種格式任何一樣也好, 都不要使用。因為無人能保證出來的時間碼會正確, 如你堅持使用可能會白白浪費幾個小時而徒勞無功。
 
 #### Can I use only audio? 可否僅用音樂檔案?
 
@@ -32,4 +38,3 @@
   Ans: Because browser almost installed in every computer. And all browser use HTML and Javascript. If I wrote an native app, you won't be able to use fiveLoadSub in OS X and Windows and even Linux easily.
 
   答: 因為幾乎每部電腦都有安裝瀏覽器, 而所有瀏覽器都使用HTML和Javascript。如果我所開發的是一個原生軟件, 那麼許多用家可能難以在不同系統上使用。
-
