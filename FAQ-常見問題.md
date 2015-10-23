@@ -6,7 +6,7 @@
 
   Ans: Depends on your browser. Most browsers support modern web standard and MPEG standard codecs/formats. Including H.264, H.263 and MPEG-2 codec contained in mp4, m4v, mpg. And AAC(LC/HEv1), MP3, PCM contained in m4a, mp3 and wav. Information above is research from internet. Support for any formats in browsers will change over time. However, the information above was tested to be supported by fiveLoadSub.
 
-  答: 要視乎你的瀏覽器。大部份瀏覽器都支援常用的已納入Web及MPEG標準下之編碼及格式。包括H.264, H.263, MPEG-2編碼並包藏於mp4, m4v, mpg中。另外還有AAC(LC/HEv1), MP3, 及PCM包藏於m4a, mp3及wav中檔案中。然而瀏覽器所支援的格式及編碼會隨時間推移而改變, 以上資訊只能代表已測試能用於fiveLoadSub。
+  答: 要視乎你的瀏覽器。大部份瀏覽器都支援常用的已納入Web及MPEG標準下之編碼及格式。包括H.264, H.263, MPEG-2編碼並包藏於mp4, m4v, mpg中。另外還有AAC(LC/HEv1), MP3, 及PCM包藏於m4a, mp3及wav中檔案中(AAC-HEv2的PS未必能解得開, 可能會被當作單聲道)。然而瀏覽器所支援的格式及編碼會隨時間推移而改變, 以上資訊只能代表已測試能用於fiveLoadSub。
 
 #### Does MOV, AVI supported? 支援MOV和AVI嗎?
 
