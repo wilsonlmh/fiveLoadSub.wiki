@@ -39,6 +39,12 @@
 
  答: 今時今日所有東西都是UTF-8(萬國碼)了, 包括你的作業系統和你的瀏覽器。如果你真有需要使用並些非萬國碼的東西, 你可嘗試`轉換工具`中的字碼轉換器。
 
+#### Why not support ASS? 為甚麼不支援ASS?
+
+  Ans: ASS is a complex subtitle format include much more information than fiveLoadSub need, like text style, animation etc. Obviously it's not really popular for objective users of fiveLoadSub. So maybe I will add ASS support in very future but not a priority task.
+
+ 答: ASS是一種複雜的字幕格式, 內包括許用fiveLoadSub用不著的資訊, 如文字格式、動畫等等。這明顯不會是fiveLoadSub目標用戶所十分流行的格式, 因此我可能將來會增加ASS的支援, 但不是當務之急。
+
 ## Misc
 #### Why use browser? 為甚麼要用瀏覽器?
 
