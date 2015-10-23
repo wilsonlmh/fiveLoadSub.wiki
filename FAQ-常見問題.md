@@ -1,0 +1,35 @@
+#FAQ 常見問題
+
+##About video file:
+
+#### What kind of video/audio file does fiveLoadSub support?  fiveLoadSub支援甚麼格式的影片/音樂檔案格式?
+
+  Ans: Depends on your browser. Most browser support modern web standard and MPEG standard codecs/formats. Including H.264, H.263 and MPEG-2 codec contained in mp4, m4v, mpg. And AAC(LC/HEv1), MP3, PCM contained in m4a, mp3 and wav. Information above is research from internet. Support for any formats in browsers will change over time. However, the information above was tested to be supported by fiveLoadSub.
+
+  答: 要視乎你的瀏覽器。大部份瀏覽器都支援常用的已納入Web及MPEG標準下之編碼及格式。包括H.264, H.263, MPEG-2編碼並包藏於mp4, m4v, mpg中。另外還有AAC(LC/HEv1), MP3, 及PCM包藏於m4a, mp3及wav中檔案中。然而瀏覽器所支援的格式及編碼會隨時間推移而改變, 以上資訊只能代表已測試能用於fiveLoadSub。
+
+#### Does MOV, AVI supported? 支援MOV和AVI嗎?
+
+  Ans: AVI and MOV is only a container. They can contain **anything** inside even a still image. Supporting depends on what kind of video/audio codec contained inside them. As the answer of last question, modern web standard and MPEG standard codec will probably supported. However, MOV maybe only supported by Safari because they both made by Apple. Also, AVI is a legacy format and doesn't really good enough for nowday usage. Maybe only MS Internet Explorer will support AVI but you may know fiveLoadSub doesn't support IE.
+
+  答: AVI和MOV僅是一個容器, 裏面可以裝入任何東西包括與影片無關的東西(如相片), 因此支援與否視乎這個容器內所包藏之編碼。如上題所述, 已納入Web及MPEG標準下之編碼有可能會被支援。然而也許只有同是蘋果設計的Safari才支援MOV。另外AVI是一種非常過時的格式, 並不適合現在使用。可能僅有微軟的Internet Explorer才能支援, 但你必需知道fiveLoadSub並不真正支援IE。
+
+#### Can I use only audio? 可否僅用音樂檔案?
+
+  Ans: Yes in theory. Any supported audio codec in supported format may run correctly in fiveLoadSub. However, I personally suggest you to re-check the subtitle by overlaying it with video(in NLE or player). Because as a video editor(yes, I'm also), I sometimes found we cannot predict some issue on the screen when we only have the audio.
+
+  答: 理論上可以, 任何支援的格式內所包藏支援的音樂編碼都能在fiveLoadSub正常運作。然而我個人建議你在完成字幕後最好與影片一起播放檢查(無論在剪接軟件還是播放器)。因為(我)作為一個剪接人員, 有時會發現如果只聽聲音的情況下, 有可能會預計不到畫面上可能出現的小毛病。
+
+#### File size limitation? 影音檔案有否限制?
+
+  Ans: Yes currently. And it's certainly depends on how many RAM you have in your computer. Here's a formula to calculate memory consumption: 11MB per minute per channel. For most media, stereo will be in use so it will turn to 22MB/minute. For a computer with less than 16GB memory, you may only utilize half of your memory as audio buffer(because your OS and browser and video also take place). If fiveLoadSub run out of physical memory, fiveLoadSub will crash instead crashing your system(some browser may not use VM/swap). For a future roadmap, I hope I can figure out how to reduce memory consumption to increase the capability of handling large files.
+
+  答: 暫時是有的, 而且故而然之是與你的電腦記憶體大小有關。以下是一個參考記憶體用量的計算公式: 11MB每聲道每分鐘。 對於大部份影音媒體來說都是立體聲, 所以正常都是22MB每分鐘。對於少於16GB記憶體的電腦來說, 你大概只能用到一半的記憶體作為聲音的暫存(你的作業系統、瀏覽器以及影片本身都佔一定空間)。如果fiveLoadSub不夠記憶體使用的話, 會直接崩潰而不會影響你的作業系統(有些瀏覽器並不會使用虛擬記憶體, 因此限制比較嚴格)。本來我希望能找到方法減用記憶體的使用, 從而有能力應付大型檔案
+
+## Misc
+#### Why use browser? 為甚麼要用瀏覽器?
+
+  Ans: Because browser almost installed in every computer. And all browser use HTML and Javascript. If I wrote an native app, you won't be able to use fiveLoadSub in OS X and Windows and even Linux easily.
+
+  答: 因為幾乎每部電腦都有安裝瀏覽器, 而所有瀏覽器都使用HTML和Javascript。如果我所開發的是一個原生軟件, 那麼許多用家可能難以在不同系統上使用。
+
