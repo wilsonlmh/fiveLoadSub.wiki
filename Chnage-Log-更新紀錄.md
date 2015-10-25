@@ -1,6 +1,30 @@
 #Chnage Log 更新紀錄
 
+##v1.x
+###v1.2(2015-10-26)
+* Add: `.app` bundle for OS X(Chrome and Safari)
+* Improvement: Reduce memory usage(almost 400MB in Chrome)
+* Bug fix: Layout issue due to font size different in different environment(`#subtitleTextArea` and `.imgButton`)
+* 新增: 封裝成`.app`, 變成普通軟件般使用
+* 改進: 減少記憶體使用量(在Chrome可減少近400MB)
+* 修復: 不同環境下字體有異導致的排版問題(`#subtitleTextArea` and `.imgButton`)
+
+###v1.1(2015-10-20)
+* Add: Text tool and charset converter
+* Improvement: Subtitle format pre-processor turn to be a converter
+* 新增: 文字處理工具及文字編碼轉換器
+* 改進: 字幕匯入格式工具改為轉換器
+
+###v1.0(2015-10-19)
+* Improvement: Semi-support Safari
+* Add: Subtitle import format pre-process dialog
+* 改進: 支援Safari(有小問題, 不影響使用)
+* 新增: 字幕匯入格式預先處工具
+
 ##v0.x
+###v0.9(2015-10-18)
+* Add: Frames(video player,editor and waveform) now resizable!
+* 新增: 三個功能框(播放器, 文字編輯器及波形圖)現在都可以隨意調整大小了!
 
 ###v0.8(2015-10-17)
 * Change: Theme change
