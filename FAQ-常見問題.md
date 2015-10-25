@@ -18,7 +18,7 @@
 
   Ans: fiveLoadSub is not design for subtitling a long movie / TV program. Instead, it face to producer/director/editor working in short movie, news, MV, documentary. For those users, they're hosting the project in NLE and they can export a low resolution proxy file for subtitling. And so they can choose any output format. For VOB, it's just part of DVD video. A typical DVD contain more than one part. You need to use some rip-software to export the stream. For M2T/MTS, subtitling a source file without any editing is meaningless. You may be wonderful result after edit. I also suggest you don't use those formats even you found your browser support. This is because no one can guarantee the time code will be correct. You may be in vain after hours.
 
-  答: fiveLoadSub並不是設計用於為長篇電影/電視劇集等上字幕, 反而是面向微電影、新聞、MV、紀錄片之制作人/導演/後期人員。他們手握的是剪接中的專案, 隨時可以輸出一個低解析度的代理檔案用作上字幕, 因此你會想到格式可以自由選擇。對於VOB, 它是DVD的一個片段, 一段DVD都包含多個片段, 因此你需用要其他軟件把影片抽取出來。對於M2T/MTS, 我認為你在未剪接的源檔案上制作字幕並無意義, 試試作少許剪接, 也許你會馬上愛上。我亦建議即使你突然發現你的瀏覽器支援這幾種格式任何一樣也好, 都不要使用。因為無人能保證出來的時間碼會正確, 如你堅持使用可能會白白浪費幾個小時而徒勞無功。
+  答: fiveLoadSub並不是設計用於為長篇電影/電視劇集等上字幕, 反而是面向微電影、新聞、MV、紀錄片之制作人/導演/後期人員。他們手握的是剪接中的專案, 隨時可以輸出一個低解析度的代理檔案用作上字幕(為節省匯出時間), 因此你會想到格式可以自由選擇。對於VOB, 它是DVD的一個片段, 一段DVD都包含多個片段, 因此你需用要其他軟件把影片抽取出來。對於M2T/MTS, 我認為你在未剪接的源檔案上制作字幕並無意義, 試試作少許剪接, 也許你會馬上愛上。我亦建議即使你突然發現你的瀏覽器支援這幾種格式任何一樣也好, 都不要使用。因為無人能保證出來的時間碼會正確, 如你堅持使用可能會白白浪費幾個小時來上字幕但結果徒勞無功。
 
 #### Can I use only audio? 可否僅用音樂檔案?
 
@@ -45,8 +45,15 @@
 
  答: ASS是一種複雜的字幕格式, 內包括許用fiveLoadSub用不著的資訊, 如文字格式、動畫等等。這明顯不會是fiveLoadSub目標用戶所十分流行的格式, 因此我可能將來會增加ASS的支援, 但不是當務之急。
 
+## Export/Save 匯出/儲存
+#### When exporting Premiere/FCP7/FCPX, what does `width`, `height`, and `frame rate` means? 在匯出到Premiere/FCP7/FCPX時, 那些`長度`、`寬度`和`影格率`是指甚麼?
+
+  Ans: They represent the parameters of your project in Premiere/FCP7/FCPX. It **DOES NOT** has any relationship to the video playing in fiveLoadSub's player. As I said, you can export a low-res proxy for subtitling. fiveLoadSub never reads any properties from the video player. If you still confuse, try to think about this: you can mix different resolution/framerate clips in your video editor. And resolution/framerate of the result product, was defined in the editing project/sequence/timeline. The parameter you defined for your editing project/sequence/timeline is exactly what fiveLoadSub need.
+
+ 答: 它們是指你在Premiere/FCP7/FCPX中專案的參數。請不要搞錯, 這些參數和在fiveLoadSub播放器播放的那影片**毫無關系**。上文有提到你可以匯出一個低解析度的代理用作上字幕, 因此fiveLoadSub永不會向播放器讀取相關資料。如果你仍然不完全解理, 你可以試想像, 不同解析度/影格率的影片可以放到同一個剪接軟件中混剪, 然而怎樣知道輸出來的成品解析度/影格率會是多少?當然是來自你的專案/序列/時間軸的設定。而fiveLoadSub所需要的, 就是專案/序列/時間軸上的設定。
+
 ## Misc
-#### Why use browser? 為甚麼要用瀏覽器?
+#### Why use browser? 為甚麼要用瀏覽器? 
 
   Ans: Because browser almost installed in every computer. And all browser use HTML and Javascript. If I wrote an native app, you won't be able to use fiveLoadSub in OS X and Windows and even Linux easily.
 
