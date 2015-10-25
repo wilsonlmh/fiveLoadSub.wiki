@@ -26,16 +26,16 @@
 
   答: 理論上可以, 任何支援的格式內所包藏支援的音樂編碼都能在fiveLoadSub正常運作。然而我個人建議你在完成字幕後最好與影片一起播放檢查(無論在剪接軟件還是播放器)。因為(我)作為一個剪接人員, 有時會發現如果只聽聲音的情況下, 有可能會預計不到畫面上可能出現的小毛病。
 
-#### File size limitation? 影音檔案有否限制?
+#### File size limitation? 影音檔案大小有否限制?
 
   Ans: Yes currently. And it's certainly depends on how many RAM you have in your computer. Here's a formula to calculate memory consumption: 11MB per minute per channel. For most media, stereo will be in use so it will turn to 22MB/minute. For a computer with less than 16GB memory, you may only utilize half of your memory as audio buffer(because your OS and browser and video also take place). If fiveLoadSub run out of physical memory, fiveLoadSub will crash instead crashing your system(some browser may not use VM/swap). For a future roadmap, I hope I can figure out how to reduce memory consumption to increase the capability of handling large files.
 
-  答: 暫時是有的, 而且故而然之是與你的電腦記憶體大小有關。以下是一個參考記憶體用量的計算公式: 11MB每聲道每分鐘。 對於大部份影音媒體來說都是立體聲, 所以正常都是22MB每分鐘。對於少於16GB記憶體的電腦來說, 你大概只能用到一半的記憶體作為聲音的暫存(你的作業系統、瀏覽器以及影片本身都佔一定空間)。如果fiveLoadSub不夠記憶體使用的話, 會直接崩潰而不會影響你的作業系統(有些瀏覽器並不會使用虛擬記憶體, 因此限制比較嚴格)。本來我希望能找到方法減用記憶體的使用, 從而有能力應付大型檔案
+  答: 暫時是有的, 而且故而然之是與你的電腦記憶體大小有關。以下是一個參考記憶體用量的計算公式: 11MB每聲道每分鐘。 對於大部份影音媒體來說都是立體聲, 所以正常都是22MB每分鐘。對於少於16GB記憶體的電腦來說, 你大概只能用到一半的記憶體作為聲音的暫存(你的作業系統、瀏覽器以及影片本身都佔一定空間)。如果fiveLoadSub不夠記憶體使用的話, 會直接崩潰而不會影響你的作業系統(有些瀏覽器並不會使用虛擬記憶體, 因此限制比較嚴格)。未來我希望能找到方法減用記憶體的使用, 從而有能力應付大型檔案
 
 ## Subtitle/Text 字幕及文字
 #### Why I got gibberish? 為甚麼文字都亂了碼?
 
-  Ans: Anything is UTF-8(Unicode) now. Including your OS and browser. If you have to due with something non-unicode, you can try to use the charset converter in `Conversion Tools`.
+  Ans: Everything is UTF-8(Unicode) now. Including your OS and browser. If you have to due with something non-unicode, you can try to use the charset converter in `Conversion Tools`.
 
  答: 今時今日所有東西都是UTF-8(萬國碼)了, 包括你的作業系統和你的瀏覽器。如果你真有需要使用並些非萬國碼的東西, 你可嘗試`轉換工具`中的字碼轉換器。
 
